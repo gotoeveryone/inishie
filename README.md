@@ -4,7 +4,7 @@
 
 ## Requirements
 
-- Node.js 24.22.1+
+- Node.js 24.24.0+
 
 ## Setup
 
