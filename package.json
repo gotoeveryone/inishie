@@ -15,7 +15,7 @@
 	"devDependencies": {
 		"@biomejs/biome": "^1.9.4",
 		"@sveltejs/adapter-static": "^4.0.1",
-		"@sveltejs/kit": "^3.0.1",
+		"@sveltejs/kit": "^3.1.1",
 		"@sveltejs/vite-plugin-svelte": "^7.1.2",
 		"@tailwindcss/vite": "^4.3.5",
 		"@testing-library/svelte": "^5.4.2",
@@ -39,5 +39,10 @@
 	"imports": {
 		"#lib/*": "./src/lib/*"
 	},
-	"type": "module"
+	"type": "module",
+	"overrides": {
+		"@firebase/firestore": {
+			"@grpc/grpc-js": "1.14.7"
+		}
+	}
 }
